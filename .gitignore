@@ -1,0 +1,7 @@
+*.sqlite
+*.json
+data/
+adapter/
+checkpoint-*/
+.ipynb_checkpoints/
+__pycache__/
